@@ -6,15 +6,15 @@ export default function HeroSaaS2() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="order-2 lg:order-1">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight">
-              MASTER AI & CODING.
+            <h4 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight">
+              <span className="text-[#4d2442]">MASTER AI & CODING.</span>
               <br />
-              <span className="bg-gradient-to-r from-blue-600 via-purple-600 to-blue-800 bg-clip-text text-transparent">
+              <span className="text-green-600">
                 BUILD THE FUTURE WITH US.
               </span>
               <br />
 
-            </h2>
+            </h4>
 
             <p className="text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
               Step into the world's most in-demand skills. At Future Skills Hub, we turn beginners into creators through hands-on, industry-focused learning.
@@ -22,17 +22,17 @@ export default function HeroSaaS2() {
 
             <div className="flex flex-wrap gap-3 mb-8 mt-4">
               {[
-                " AI-powered insights",
-                " 10x faster deployment",
-                " Enterprise security",
-                " Real-time analytics",
-                " Real-time analytics",
+                { dot: "bg-green-500 ", text: " AI-powered insights", color: "text-[#babecf]" },
+                { dot: "bg-blue-500", text: " 10x faster deployment", color: "text-[#babecf]" },
+                { dot: "bg-purple-500", text: " Enterprise security", color: "text-[#babecf]" },
+                { dot: "bg-pink-500", text: " Real-time analytics", color: "text-[#babecf]" },
+                { dot: "bg-orange-500", text: " Real-time analytics", color: "text-[#babecf]" },
               ].map((feature, index) => (
                 <button
                   key={index}
-                  className="px-4 py-2 text-gray-800 dark:text-black font-semibold  rounded-xl border border-transparent transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lghover:border-green-500hover:bg-gradient-to-r hover:from-green-100 hover:to-green-200 font-sans cursor-pointer text-sm"
-                >
-                  {feature}
+                  className={`px-4 py-2 ${feature.color} font-semibold  rounded-xl border border-transparent transition-all duration-300 transform hover:scale-105 shadow-md hover:shadow-lghover:border-green-500hover:bg-gradient-to-r hover:from-green-100 hover:to-green-200 font-sans cursor-pointer text-sm`}
+                > <span className={`inline-block w-2 h-2 rounded-full ${feature.dot}`}></span>
+                  {feature.text}
                 </button>
               ))}
             </div>
@@ -87,7 +87,7 @@ export default function HeroSaaS2() {
                   <div className="w-3 h-3 bg-green-500 rounded-full"></div>
                 </div>
                 <img
-                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=700&h=600&q=80"
+                  src="/public/image.png"
                   alt="Tech Coding Workspace"
                   width={700}
                   height={600}

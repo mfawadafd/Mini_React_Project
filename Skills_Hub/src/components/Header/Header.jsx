@@ -1,6 +1,8 @@
 
 import React, { useRef, useState } from "react";
+import { Mail, Phone } from "lucide-react";
 import useOnClickOutside from "../../hooks/useOnClickOutside";
+
 
 
 export default function Header() {
@@ -43,7 +45,7 @@ export default function Header() {
         </a>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center gap-1 lg:gap-2 flex-1 ml-4 lg:ml-12">
+        <nav className="hidden md:flex items-center gap-1 lg:gap-2 flex-1 ml-4 lg:ml-28">
           {menuItems.map((item) => (
             <a
               key={item.label}
@@ -57,33 +59,33 @@ export default function Header() {
 
         {/* Desktop CTA Buttons */}
         <div className="hidden lg:flex items-center gap-2 lg:gap-4 flex-shrink-0">
-          <button className="flex items-center gap-2 px-4 lg:px-6 py-2 font-semibold text-sm lg:text-base rounded-xl bg-green-600 text-white hover:bg-green-700 transition-colors duration-200">
+          <button className="flex items-center gap-2 px-4 lg:px-6 py-2 font-semibold text-sm lg:text-base rounded-xl bg-green-600 text-white hover:bg-green-700 transition-colors duration-200 cursor-pointer">
             Contact Us
-            <span>→</span>
+            <span className="cursor-pointer">→</span>
           </button>
 
           <a
             href="#"
-            className="w-8 h-8 lg:w-10 lg:h-10 flex items-center justify-center rounded-full bg-purple-600 hover:bg-purple-700 cursor-pointer transition-colors duration-200 text-base lg:text-lg"
+            className="w-8 h-8 lg:w-10 lg:h-10 flex items-center justify-center rounded-full bg-purple-600 hover:bg-purple-700 cursor-pointer transition-colors duration-200"
             title="Email us"
           >
-            📧
+            <Mail className="w-4 h-4 lg:w-5 lg:h-5 text-white" />
           </a>
 
           <a
             href="#"
-            className="w-8 h-8 lg:w-10 lg:h-10 flex items-center justify-center rounded-full bg-green-500 hover:bg-green-600 text-white cursor-pointer transition-colors duration-200 text-base lg:text-lg"
+            className="w-8 h-8 lg:w-10 lg:h-10 flex items-center justify-center rounded-full bg-green-500 hover:bg-green-600 cursor-pointer transition-colors duration-200"
             title="Call us"
           >
-            📞
+            <Phone className="w-4 h-4 lg:w-5 lg:h-5 text-white" />
           </a>
         </div>
 
         {/* Mobile CTA Buttons (Hidden on compact mobile screens to preserve space) */}
         <div className="hidden sm:flex lg:hidden items-center gap-2 flex-shrink-0">
-          <button className="flex items-center gap-1 px-3 py-1.5 font-semibold text-xs sm:text-sm rounded-lg bg-green-600 text-white hover:bg-green-700 transition-colors duration-200">
+          <button className="flex items-center gap-1 px-3 py-1.5 font-semibold text-xs sm:text-sm rounded-lg bg-green-600 text-white hover:bg-green-700 transition-colors duration-200 cursor-pointer">
             Contact
-            <span>→</span>
+            <span className="cursor-pointer">→</span>
           </button>
 
           <a
@@ -91,7 +93,15 @@ export default function Header() {
             className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center rounded-full bg-purple-600 hover:bg-purple-700 cursor-pointer transition-colors duration-200 text-sm sm:text-base"
             title="Email us"
           >
-            📧
+            <Mail className="w-4 h-4 lg:w-5 lg:h-5 text-white" />
+          </a>
+
+          <a
+            href="#"
+            className="w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center rounded-full bg-green-500 hover:bg-green-600 cursor-pointer transition-colors duration-200 text-sm sm:text-base"
+            title="Call us"
+          >
+            <Phone className="w-4 h-4 lg:w-5 lg:h-5 text-white" />
           </a>
         </div>
 
@@ -135,51 +145,53 @@ export default function Header() {
             </svg>
           )}
         </button>
-      </div>
+      </div >
 
       {/* Mobile Navigation Menu */}
-      {isMenuOpen && (
-        <nav className="md:hidden bg-white border-t border-gray-200 shadow-lg animate-in fade-in duration-200">
-          <div className="px-4 sm:px-6 py-3 space-y-2">
-            {menuItems.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className="block px-4 py-2 text-sm sm:text-base font-semibold text-gray-700 hover:bg-gray-100 hover:text-blue-600 rounded-lg transition-colors duration-200"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                {item.label}
-              </a>
-            ))}
-
-            {/* Mobile CTA Actions */}
-            <div className="pt-2 mt-2 border-t border-gray-200 space-y-2">
-              <button className="w-full flex items-center justify-center gap-2 px-4 py-2 font-semibold text-sm rounded-lg bg-green-600 text-white hover:bg-green-700 transition-colors duration-200">
-                Contact Us
-                <span>→</span>
-              </button>
-
-              <div className="flex gap-2 justify-center">
+      {
+        isMenuOpen && (
+          <nav className="md:hidden bg-white border-t border-gray-200 shadow-lg animate-in fade-in duration-200">
+            <div className="px-4 sm:px-6 py-3 space-y-2">
+              {menuItems.map((item) => (
                 <a
-                  href="#"
-                  className="w-10 h-10 flex items-center justify-center rounded-full bg-purple-600 hover:bg-purple-700 cursor-pointer transition-colors duration-200 text-lg"
-                  title="Email us"
+                  key={item.label}
+                  href={item.href}
+                  className="block px-4 py-2 text-sm sm:text-base font-semibold text-gray-700 hover:bg-gray-100 hover:text-blue-600 rounded-lg transition-colors duration-200"
+                  onClick={() => setIsMenuOpen(false)}
                 >
-                  📧
+                  {item.label}
                 </a>
+              ))}
 
-                <a
-                  href="#"
-                  className="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 hover:bg-green-600 text-white cursor-pointer transition-colors duration-200 text-lg"
-                  title="Call us"
-                >
-                  📞
-                </a>
+              {/* Mobile CTA Actions */}
+              <div className="pt-2 mt-2 border-t border-gray-200 space-y-2">
+                <button className="w-full flex items-center justify-center gap-2 px-4 py-2 font-semibold text-sm rounded-lg bg-green-600 text-white hover:bg-green-700 transition-colors duration-200">
+                  Contact Us
+                  <span>→</span>
+                </button>
+
+                <div className="flex gap-2 justify-center">
+                  <a
+                    href="#"
+                    className="w-10 h-10 flex items-center justify-center rounded-full bg-purple-600 hover:bg-purple-700 cursor-pointer transition-colors duration-200 text-lg"
+                    title="Email us"
+                  >
+                    📧
+                  </a>
+
+                  <a
+                    href="#"
+                    className="w-10 h-10 flex items-center justify-center rounded-full bg-green-500 hover:bg-green-600 text-white cursor-pointer transition-colors duration-200 text-lg"
+                    title="Call us"
+                  >
+                    📞
+                  </a>
+                </div>
               </div>
             </div>
-          </div>
-        </nav>
-      )}
-    </header>
+          </nav>
+        )
+      }
+    </header >
   );
 }

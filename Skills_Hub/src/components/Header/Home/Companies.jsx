@@ -110,7 +110,7 @@ export default function Companies() {
         </div>
 
         {/* 🔥 NEW MARQUEE SECTION */}
-        <div className="bg-gray-400 py-10 relative overflow-hidden">
+        <div className="bg-[#f2f3f7] py-10 relative overflow-hidden">
 
           {/* overlay */}
           <div className="absolute inset-0 bg-gray-800/10 backdrop-blur-[2px]"></div>
