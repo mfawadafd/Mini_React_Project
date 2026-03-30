@@ -3,10 +3,29 @@
 export default function HeroSaaS2() {
   return (
     <section className="relative w-full min-h-screen pt-28 lg:pt-32 pb-12 flex flex-col justify-center">
+
+      {/* ── Animations ── */}
+      <style>{`
+        @keyframes fadeUp {
+          from { opacity: 0; transform: translateY(32px); }
+          to   { opacity: 1; transform: translateY(0); }
+        }
+        .fade-up        { animation: fadeUp 0.7s ease both; }
+        .fade-up-d1     { animation-delay: 0.1s; }
+        .fade-up-d2     { animation-delay: 0.25s; }
+        .fade-up-d3     { animation-delay: 0.4s; }
+        .fade-up-d4     { animation-delay: 0.55s; }
+
+        @keyframes float {
+          0%, 100% { transform: translateY(0px); }
+          50%       { transform: translateY(-14px); }
+        }
+        .float { animation: float 5s ease-in-out infinite; }
+      `}</style>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="order-2 lg:order-1">
-            <h4 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight">
+            <h4 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight fade-up">
               <span className="text-[#4d2442]">MASTER AI & CODING.</span>
               <br />
               <span className="text-green-600">
@@ -16,11 +35,11 @@ export default function HeroSaaS2() {
 
             </h4>
 
-            <p className="text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed">
+            <p className="text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed fade-up fade-up-d1">
               Step into the world's most in-demand skills. At Future Skills Hub, we turn beginners into creators through hands-on, industry-focused learning.
             </p>
 
-            <div className="flex flex-wrap gap-3 mb-8 mt-4">
+            <div className="flex flex-wrap gap-3 mb-8 mt-4 fade-up fade-up-d2">
               {[
                 { dot: "bg-green-500 ", text: " AI-powered insights", color: "text-[#babecf]" },
                 { dot: "bg-blue-500", text: " 10x faster deployment", color: "text-[#babecf]" },
@@ -37,7 +56,7 @@ export default function HeroSaaS2() {
               ))}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <div className="flex flex-col sm:flex-row gap-4 mb-8 fade-up fade-up-d3">
               <button className="w-full sm:w-auto px-8 py-4   bg-[#612D53] text-white font-semibold rounded-4xl shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer">
                 View All Courses
                 <span className="ml-2">→</span>
@@ -77,11 +96,11 @@ export default function HeroSaaS2() {
                         </div> */}
           </div>
 
-          <div className="order-1 lg:order-2 relative mt-6 md:-mt-8 lg:-mt-12">
+          <div className="order-1 lg:order-2 relative mt-6 md:-mt-8 lg:-mt-12 fade-up fade-up-d2">
             <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl blur-2xl opacity-20"></div>
-              <div className="relative bg-white dark:bg-zinc-900 rounded-2xl shadow-2xl p-6">
-                <div className="flex items-center gap-3 mb-4">
+              <div className="absolute -inset-6 bg-gradient-to-br from-[#4d2442]/20 to-green-400/20 rounded-[2rem] blur-3xl opacity-60"></div>
+              <div className="relative bg-white dark:bg-zinc-900 rounded-3xl shadow-2xl p-4 border border-gray-100 float">
+                <div className="flex items-center gap-3 mb-3 px-2">
                   <div className="w-3 h-3 bg-red-500 rounded-full"></div>
                   <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
                   <div className="w-3 h-3 bg-green-500 rounded-full"></div>
@@ -91,8 +110,21 @@ export default function HeroSaaS2() {
                   alt="Tech Coding Workspace"
                   width={700}
                   height={600}
-                  className="w-full h-[300px] lg:h-[450px] object-cover rounded-lg shadow-xl"
+                  className="w-full h-[300px] lg:h-[450px] object-cover rounded-2xl shadow-xl"
                 />
+                {/* Floating badge — bottom left */}
+                {/* <div className="absolute -bottom-5 -left-5 bg-white rounded-2xl shadow-xl px-4 py-3 flex items-center gap-3 border border-gray-100">
+                  <div className="w-9 h-9 rounded-full bg-green-500 flex items-center justify-center text-white font-bold">✓</div>
+                  <div>
+                    <p className="text-xs text-gray-400 font-medium">Students Enrolled</p>
+                    <p className="text-base font-extrabold text-[#4d2442]">110+ Learners</p>
+                  </div>
+                </div> */}
+                {/* Floating badge — top right */}
+                {/* <div className="absolute -top-5 -right-5 bg-[#4d2442] rounded-2xl shadow-xl px-4 py-3">
+                  <p className="text-white text-xs font-semibold">Since 2015</p>
+                  <p className="text-green-400 text-base font-extrabold">10+ Years</p>
+                </div> */}
               </div>
             </div>
 
