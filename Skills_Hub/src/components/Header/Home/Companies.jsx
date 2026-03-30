@@ -54,9 +54,9 @@ function AnimatedCounter({ target, suffix = "", duration = 2000 }) {
   }, [target, duration, isVisible]);
 
   return (
-    <span ref={domRef}>
+    <span ref={domRef} className="relative inline-block">
       {value}
-      <span className="text-white">{suffix}</span>
+      <span className="text-white text-3xl font-bold absolute -top-2 -right-4">{suffix}</span>
     </span>
   );
 }
@@ -83,7 +83,7 @@ export default function Companies() {
   return (
     <section className="relative w-full pt-2 lg:pt-4 pb-0 bg-white dark:bg-transparent overflow-hidden">
 
-      {/* 🔥 Animation Style */}
+      {/*  Animation Style */}
       <style>{`
         @keyframes infiniteScroll {
           0% { transform: translateX(0); }
@@ -97,84 +97,79 @@ export default function Companies() {
         }
       `}</style>
 
+      {/* Heading — stays constrained */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        {/* Heading */}
         <div className="text-center mb-10 md:mb-16">
           <span className="inline-block py-1 px-3 rounded-full bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
             TRUSTED PARTNERS
           </span>
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-gray-900">
+          <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#4d2442]">
             Top companies hiring our graduates
           </h2>
         </div>
+      </div>
 
-        {/* 🔥 NEW MARQUEE SECTION */}
-        <div className="bg-[#f2f3f7] py-10 relative overflow-hidden">
+      {/* MARQUEE SECTION — full width */}
+      <div className="w-full bg-[#f2f3f7] py-10 relative overflow-hidden">
 
-          {/* overlay */}
-          <div className="absolute inset-0 bg-gray-800/10 backdrop-blur-[2px]"></div>
+        {/* overlay */}
+        <div className="absolute inset-0 bg-gray-800/10 backdrop-blur-[2px]"></div>
 
-          <div className="relative z-10 overflow-hidden"
-            style={{
-              maskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)',
-              WebkitMaskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)'
-            }}
-          >
-
-            <div className="flex w-max animate-infinite-scroll items-center gap-12">
-
-              {[...companies, ...companies].map((company, index) => (
+        <div className="relative z-10 overflow-hidden"
+          style={{
+            maskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)',
+            WebkitMaskImage: 'linear-gradient(to right, transparent, black 10%, black 90%, transparent)'
+          }}
+        >
+          <div className="flex w-max animate-infinite-scroll items-center gap-12">
+            {[...companies, ...companies].map((company, index) => (
+              <div
+                key={index}
+                className="flex items-center gap-3 min-w-[140px] justify-center group cursor-pointer"
+              >
+                {/* LOGO */}
                 <div
-                  key={index}
-                  className="flex items-center gap-3 min-w-[140px] justify-center group cursor-pointer"
+                  className="text-4xl transition-all duration-300 group-hover:scale-125"
+                  style={{
+                    color: company.color,
+                    filter: "none",
+                    opacity: 1
+                  }}
                 >
-
-                  {/* LOGO */}
-                  <div
-                    className="text-4xl transition-all duration-300 group-hover:scale-125"
-                    style={{
-                      color: company.color,
-                      filter: "none",
-                      opacity: 1
-                    }}
-                  >
-                    {company.logo}
-                  </div>
-
-                  {/* NAME */}
-                  <span
-                    className="text-sm font-semibold text-gray-900"
-                    style={{ color: company.color }}
-                  >
-                    {company.name}
-                  </span>
-
+                  {company.logo}
                 </div>
-              ))}
 
-            </div>
-          </div>
-        </div>
-
-        {/* Stats Section */}
-        <div className="relative overflow-hidden bg-[#4d2442] ">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-12 px-6">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl lg:text-6xl font-extrabold text-green-400 mb-2">
-                  <AnimatedCounter
-                    target={stat.number}
-                    suffix={stat.suffix}
-                  />
-                </div>
-                <p className="text-blue-100">{stat.label}</p>
+                {/* NAME */}
+                <span
+                  className="text-sm font-semibold text-gray-900"
+                  style={{ color: company.color }}
+                >
+                  {company.name}
+                </span>
               </div>
             ))}
           </div>
         </div>
-
       </div>
+
+      {/* Stats Section — full width */}
+      <div className="w-full relative overflow-hidden bg-[#4d2442]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 py-12 px-6">
+          {stats.map((stat, index) => (
+            <div key={index} className="text-center">
+              <div className="text-3xl lg:text-6xl font-extrabold text-green-400 mb-2">
+                <AnimatedCounter
+                  target={stat.number}
+                  suffix={stat.suffix}
+                />
+              </div>
+              <p className="text-blue-100">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+        <hr className="border-purple-200 dark:border-purple-700 mr-25 ml-25 " />
+      </div>
+
     </section>
   );
 }

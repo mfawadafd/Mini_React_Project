@@ -54,25 +54,28 @@ export default function HeroSaaS1() {
     const visibleCards = cardsData.slice(startIndex, startIndex + 3);
 
     return (
-        <section className="relative w-full bg-white dark:bg-gray-900">
+        <section className="relative w-full bg-white">
 
             <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-16 bg-gradient-to-r from-[#612D53]/50 to-[#612D53]/10  mt-10 rounded-sm">
 
                 {/* Heading */}
                 <div className="text-center">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full text-sm font-medium mb-8">
+                    <div className="inline-flex items-center gap-2 px-4 py-1 text-[#5c1c00]  rounded-full text-sm font-medium mb-8 border-2 hover:border-2 hover:border-red-500 transition-all duration-300">
                         Client Review
                     </div>
 
-                    <h1 className="text-5xl md:text-7xl font-bold text-gray-900 dark:text-white mb-6 leading-tight">
-                        <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                            What Our Client Says
+                    <h4 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white mb-6 leading-tight">
+                        <span className="text-[#612D53]">
+                            What Our Client {" "}
                         </span>
-                        <br />
-                        About Us
-                    </h1>
+                        <span className="text-green-500">
+                            Says About Us
+                        </span>
+                    </h4>
 
-                    <p className="text-xl text-gray-600 dark:text-gray-400 mb-12 max-w-3xl mx-auto leading-relaxed">
+                    <p className="text-xl text-gray-600 dark:text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+                        We don't just build websites, we build experiences.
+                        We don't just build websites, we build experiences.
                         We don't just build websites, we build experiences.
                     </p>
                 </div>
@@ -97,8 +100,8 @@ export default function HeroSaaS1() {
                             onClick={handlePrev}
                             disabled={startIndex === 0}
                             className={`p-4 rounded-full flex items-center justify-center transition-all duration-300 ${startIndex === 0
-                                    ? "bg-gray-200 text-gray-400 cursor-not-allowed dark:bg-gray-800 dark:text-gray-600"
-                                    : "bg-blue-600 text-white hover:bg-blue-700 shadow-lg transform hover:-translate-x-1"
+                                ? "bg-gray-200 text-gray-400 cursor-not-allowed dark:bg-gray-800 dark:text-gray-600"
+                                : "bg-blue-600 text-white hover:bg-blue-700 shadow-lg transform hover:-translate-x-1"
                                 }`}
                         >
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
@@ -121,8 +124,8 @@ export default function HeroSaaS1() {
                             onClick={handleNext}
                             disabled={startIndex >= cardsData.length - 3}
                             className={`p-4 rounded-full flex items-center justify-center transition-all duration-300 ${startIndex >= cardsData.length - 3
-                                    ? "bg-gray-200 text-gray-400 cursor-not-allowed dark:bg-gray-800 dark:text-gray-600"
-                                    : "bg-blue-600 text-white hover:bg-blue-700 shadow-lg transform hover:translate-x-1"
+                                ? "bg-gray-200 text-gray-400 cursor-not-allowed dark:bg-gray-800 dark:text-gray-600"
+                                : "bg-blue-600 text-white hover:bg-blue-700 shadow-lg transform hover:translate-x-1"
                                 }`}
                         >
                             <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">

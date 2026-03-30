@@ -21,15 +21,15 @@ export default function Courses() {
 
     return (
         <section className="w-full relative z-0">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="w-full">
                 {/* Unified Background Block mapping directly with width of Stats component */}
-                <div className="w-full bg-[#4d2442] pt-10 pb-16 md:pt-16 md:pb-24 rounded-b-3xl flex flex-col items-center justify-center">
+                <div className="w-full bg-[#4d2442] pt-10 pb-16 md:pt-16 md:pb-24 flex flex-col items-center justify-center">
 
                     {/* Header Section */}
                     <div className="flex flex-col text-center mb-10 md:mb-14 px-4">
-                        <h1 className="max-w-4xl text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 tracking-tight leading-tight">
-                            Explore Tech Courses
-                        </h1>
+                        <h4 className="max-w-4xl text-2xl md:text-4xl lg:text-5xl font-bold text-white mb-6 tracking-tight leading-tight">
+                            Shape <span className="text-green-400">Your Future</span> with <br /> AI & Tech Skills
+                        </h4>
                         <p className="text-lg md:text-xl text-blue-100/90 max-w-2xl mx-auto">
                             Discover a wide variety of courses designed to help you build real-world experience and accelerate your career growth in the tech industry.
                         </p>
@@ -76,8 +76,8 @@ export default function Courses() {
                     </div>
 
                     {/* View All Courses Button */}
-                    <div className="w-full flex items-center justify-center mt-12 px-4 mb-4">
-                        <button className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-lg shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer flex items-center justify-center">
+                    <div className="w-full flex items-center justify-center mt-12 px-4 mb-3">
+                        <button className="w-full sm:w-auto px-6 py-3 bg-white hover:from-blue-700 hover:to-purple-700 text-black font-semibold rounded-4xl shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer flex items-center justify-center">
                             View All Courses
                             <span className="ml-2">→</span>
                         </button>

@@ -22,9 +22,9 @@ export default function App() {
 
                         {/* LEFT SIDE (Text) */}
                         <div className="relative z-10 w-full lg:w-1/2 text-left">
-                            <h1 className="text-2xl md:text-4xl font-bold text-white leading-snug">
-                                Ready to Shape your Future with Future Skills Hub
-                            </h1>
+                            <h4 className="text-2xl md:text-3xl font-bold text-white leading-snug">
+                                Ready to <span className="text-green-400">Shape your Future</span>  with Future Skills Hub
+                            </h4>
                         </div>
 
                         {/* RIGHT SIDE (Buttons) */}
@@ -35,7 +35,7 @@ export default function App() {
                                 href="https://wa.me/923169753567"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white text-sm font-semibold rounded-lg transition-all duration-200 shadow-sm hover:shadow-md"
+                                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 bg-green-500 hover:bg-green-600 text-white text-sm font-semibold rounded-4xl transition-all duration-200 shadow-sm hover:shadow-md"
                             >
                                 {/* WhatsApp SVG Icon */}
                                 <svg
@@ -51,14 +51,14 @@ export default function App() {
                             </a>
 
                             {/* Second Button */}
-                            <button className="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white text-sm font-semibold rounded-lg shadow-sm hover:shadow-md transition-all duration-200">
+                            <button className="w-full sm:w-auto px-6 py-3 bg-[#612D53] text-white text-sm font-semibold rounded-4xl shadow-sm hover:shadow-md transition-all duration-200">
                                 Get Free Consultation →
                             </button>
 
                         </div>
                     </div>
                     <div className="flex items-center justify-center">
-                        <button className="w-full sm:w-auto px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white text-sm font-semibold rounded-lg shadow-sm hover:shadow-md transition-all duration-200 mt-4">
+                        <button className="w-full sm:w-auto px-6 py-2  text-[#612D53] text-sm font-semibold rounded-4xl shadow-sm hover:shadow-md transition-all duration-200 mt-4 border-2 border-[#612D53]">
                             RECENT WORK
                         </button>
                     </div>
@@ -77,12 +77,12 @@ export default function App() {
                         </p>
 
                         {/* Button with Contact Icon */}
-                        <button className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white text-sm font-semibold rounded-lg shadow-sm hover:shadow-md transition-all duration-200">
+                        <button className="flex items-center gap-2 px-6 py-3 bg-[#612D53] text-white text-sm font-semibold rounded-4xl shadow-sm hover:shadow-md transition-all duration-200">
 
                             {/* Contact Icon (Message Icon) */}
                             <svg
                                 xmlns="http://www.w3.org/2000/svg"
-                                className="w-5 h-5"
+                                className="w-5 h-5 "
                                 fill="none"
                                 viewBox="0 0 24 24"
                                 stroke="currentColor"

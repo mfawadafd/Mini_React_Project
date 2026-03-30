@@ -28,9 +28,9 @@ export default function ExactCTA() {
             {/* TOP CONTENT */}
             <div className="max-w-4xl mx-auto text-center px-4">
 
-                <h1 className="text-4xl md:text-6xl font-extrabold leading-tight">
+                <h4 className="text-3xl md:text-5xl font-extrabold leading-tight">
                     Ready to Shape Your <br /> Future with Future Skill Hub?
-                </h1>
+                </h4>
 
                 <p className="mt-4 text-white/80 text-lg">
                     Join 1,300+ Pakistani businesses that trust Swismax Solutions as their digital partner.

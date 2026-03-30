@@ -6,7 +6,7 @@ export default function HeroSaaS2() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="order-2 lg:order-1">
-            <h4 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight">
+            <h4 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-bold text-gray-900 dark:text-gray-900 mb-6 leading-tight">
               <span className="text-[#4d2442]">MASTER AI & CODING.</span>
               <br />
               <span className="text-green-600">
@@ -38,7 +38,7 @@ export default function HeroSaaS2() {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
-              <button className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-semibold rounded-lg shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer">
+              <button className="w-full sm:w-auto px-8 py-4   bg-[#612D53] text-white font-semibold rounded-4xl shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer">
                 View All Courses
                 <span className="ml-2">→</span>
               </button>
@@ -46,7 +46,7 @@ export default function HeroSaaS2() {
                 href="https://wa.me/923169753567"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 bg-green-500 hover:bg-green-600 text-white font-semibold rounded-lg transition-all duration-200 shadow-md hover:shadow-lg cursor-pointer"
+                className="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4  bg-green-500 text-white font-semibold rounded-4xl shadow-lg transform hover:scale-105 transition-all duration-200 cursor-pointer"
               >
                 {/* WhatsApp Icon */}
                 <svg

@@ -59,7 +59,7 @@ export default function Header() {
 
         {/* Desktop CTA Buttons */}
         <div className="hidden lg:flex items-center gap-2 lg:gap-4 flex-shrink-0">
-          <button className="flex items-center gap-2 px-4 lg:px-6 py-2 font-semibold text-sm lg:text-base rounded-xl bg-green-600 text-white hover:bg-green-700 transition-colors duration-200 cursor-pointer">
+          <button className="flex items-center gap-2 px-4 lg:px-6 py-2 font-semibold text-sm lg:text-base rounded-4xl bg-green-600 text-white hover:bg-green-700 transition-colors duration-200 cursor-pointer">
             Contact Us
             <span className="cursor-pointer">→</span>
           </button>
