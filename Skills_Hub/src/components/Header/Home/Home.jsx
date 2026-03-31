@@ -106,7 +106,7 @@ export default function HeroSaaS2() {
                   <div className="w-3 h-3 bg-green-500 rounded-full"></div>
                 </div>
                 <img
-                  src="/public/image.png"
+                  src="/image.png"
                   alt="Tech Coding Workspace"
                   width={700}
                   height={600}

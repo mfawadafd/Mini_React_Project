@@ -25,8 +25,8 @@ export default function Header() {
   ];
 
   return (
-    <header className="w-full bg-white/80 dark:bg-white-900/80 text-gray-800 dark:text-gray-100 shadow-sm fixed top-0 left-0 z-50 backdrop-blur-md transition-all duration-300">
-      <div className="flex justify-between items-center px-4 sm:px-6 lg:px-8 py-3 sm:py-4" ref={ref}>
+    <header ref={ref} className="w-full bg-white/80 dark:bg-white-900/80 text-gray-800 dark:text-gray-100 shadow-sm fixed top-0 left-0 z-50 backdrop-blur-md transition-all duration-300">
+      <div className="flex justify-between items-center px-4 sm:px-6 lg:px-8 py-3 sm:py-4">
         {/* Logo */}
         <Link
           to="/"
